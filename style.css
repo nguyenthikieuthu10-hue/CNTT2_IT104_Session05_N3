@@ -1,0 +1,16 @@
+/* Bài N3: Lịch thi đấu ngày hội thể thao khu phố */
+
+h1, h2 {
+  font-family: Tahoma, sans-serif;
+  color: #1b4f72;
+}
+
+.schedule > li {
+  font-weight: 700;
+  color: #1b4f72;
+}
+
+.schedule > li > ul > li {
+  font-weight: 400;
+  color: #3d3d3d;
+}
